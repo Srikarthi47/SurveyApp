@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Srikarthi47/SurveyApp/static/css/main.f855e6bc.css",
+    "main.js": "/Srikarthi47/SurveyApp/static/js/main.9adade53.js",
+    "static/js/453.88a1cc49.chunk.js": "/Srikarthi47/SurveyApp/static/js/453.88a1cc49.chunk.js",
+    "index.html": "/Srikarthi47/SurveyApp/index.html",
+    "main.f855e6bc.css.map": "/Srikarthi47/SurveyApp/static/css/main.f855e6bc.css.map",
+    "main.9adade53.js.map": "/Srikarthi47/SurveyApp/static/js/main.9adade53.js.map",
+    "453.88a1cc49.chunk.js.map": "/Srikarthi47/SurveyApp/static/js/453.88a1cc49.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.9adade53.js"
+  ]
+}
