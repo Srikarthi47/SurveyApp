@@ -1,25 +1,45 @@
-import logo from './logo.svg';
-import './App.css';
+import React, { useState } from "react";
+import "./App.css";
+import Navbar from "./components/navbar";
+import Nos from "./components/survey-calculations/nos";
+import Pythagoras from "./components/survey-calculations/pythogoras";
+import OffsetIntersectionUI from "./components/survey-calculations/intersection";
 
 function App() {
+  const [page, setPage] = useState("nos");
+
+  const renderPage = () => {
+    switch (page) {
+      case "nos":
+        return <Nos />;
+      case "pythagoras":
+        return <Pythagoras />;
+      case "intersection":
+        return <OffsetIntersectionUI/>
+      default:
+        return <Nos />;
+    }
+  };
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div style={styles.container}>
+      <Navbar setPage={setPage} />
+
+      <div style={styles.content}>
+        {renderPage()}
+      </div>
     </div>
   );
 }
+
+const styles = {
+  container: {
+    display: "flex",
+  },
+  content: {
+    flex: 1,
+    padding: "20px",
+  },
+};
 
 export default App;
